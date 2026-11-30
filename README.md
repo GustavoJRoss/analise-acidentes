@@ -1,6 +1,6 @@
 # Risco de acidentes nas rodovias de Santa Catarina
 
-**Projeto final de Aprendizagem de Máquina** · Gustavo Ross · Kevin C. El Azar · Guilherme Assis · Bredley Bauer · Gabriel Coelho · Gustavo Haiduk
+**Projeto final de Aprendizagem de Máquina** · Gustavo Ross · Kevin C. El Azar · Guilherme Assis
 
 Dois modelos de classificação estimam a **chance de acontecer ao menos um acidente** num trecho de rodovia de SC,
 num dia e num período do dia (madrugada, manhã, tarde, noite), a partir de dados abertos de acidentes, clima,
@@ -98,6 +98,8 @@ cd backend
 `python -m scripts.empacotar_artefatos` gera o `dist/artefatos.zip` publicado na Release.
 
 ## Pipeline MLOps (Trabalho N3)
+
+> Esta seção é do **Trabalho N3 de Análise Preditiva** (equipe na seção [Equipe](#equipe)).
 
 Um único workflow agendado (`.github/workflows/pipeline_mlops.yml`, todo dia às 06:17 de Brasília) executa um
 ciclo completo para a rede **BR**, em sequência:
@@ -261,6 +263,14 @@ Fontes dos dados públicos usados no projeto (acesso em novembro de 2026).
 9. NOMINATIM. **Geocodificação com dados do OpenStreetMap**. Disponível em: <https://nominatim.org/>.
 
 ## Equipe
+
+**Aprendizagem de Máquina (projeto final):**
+
+- Gustavo Ross
+- Kevin C. El Azar
+- Guilherme Assis
+
+**Análise Preditiva (Trabalho N3, pipeline MLOps):**
 
 - Gustavo Ross
 - Kevin C. El Azar

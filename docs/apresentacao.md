@@ -3,7 +3,7 @@
 Duração sugerida: **15 min** (11 min de slides + 3 min de demonstração + 1 min de fechamento), e depois perguntas.
 Os gráficos de apoio saem do `projeto_final.ipynb` (seção indicada em cada slide).
 
-**Equipe:** Gustavo Ross · Kevin C. El Azar · Guilherme Assis · Bredley Bauer · Gabriel Coelho · Gustavo Haiduk
+**Equipe:** Gustavo Ross · Kevin C. El Azar · Guilherme Assis
 
 | # | Slide | Mensagem principal | Apoio |
 |---|---|---|---|
