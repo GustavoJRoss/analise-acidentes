@@ -1,0 +1,4 @@
+,roc_auc,pr_auc,brier,razao_prevista_observada,captura_top_10pct,captura_top_5pct
+logistica,0.7832,0.1288,0.01949,0.939,0.4568,0.3353
+hist_gradient_boosting,0.8087,0.134,0.01937,0.925,0.4871,0.3563
+vigente,0.8091,0.1355,0.01936,0.93,0.4886,0.3547
