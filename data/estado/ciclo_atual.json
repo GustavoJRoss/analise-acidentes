@@ -1,7 +1,7 @@
 {
-  "cycle_id": "20261205-1756-47550668907",
-  "data_version": "v2024-11-4762d341",
-  "iniciado_em": "2026-12-05T17:56:41+00:00",
+  "cycle_id": "20261206-1751-47681522239",
+  "data_version": "v2024-12-73b1f3da",
+  "iniciado_em": "2026-12-06T17:51:30+00:00",
   "lotes": [
     "2024-01",
     "2024-02",
@@ -13,62 +13,63 @@
     "2024-08",
     "2024-09",
     "2024-10",
-    "2024-11"
+    "2024-11",
+    "2024-12"
   ],
   "lotes_novos": [
-    "2024-11"
+    "2024-12"
   ],
-  "fim_dos_dados": "2024-11-30",
-  "linhas_brutas": 157664,
-  "linhas_brutas_novas": 1809,
-  "duplicatas_removidas": 158447,
+  "fim_dos_dados": "2024-12-31",
+  "linhas_brutas": 159461,
+  "linhas_brutas_novas": 1797,
+  "duplicatas_removidas": 161307,
   "primeiro_ciclo": false,
   "gatilho": "schedule",
-  "inicio_validacao": "2024-06-01",
-  "run_etl": "55cb5b462fd44d2c8c0258acc31afebc",
+  "inicio_validacao": "2024-07-01",
+  "run_etl": "7595442d803a4c39833e451685beabe4",
   "alerta_drift": false,
   "features_eleitas": [
     "taxa_historica_periodo",
+    "taxa_historica",
     "acid_ult_365d",
     "delegacia",
-    "taxa_historica",
+    "lon",
     "br",
     "vmd",
-    "lon",
     "lat",
     "periodo_idx",
     "temperatura",
     "nebulosidade"
   ],
-  "run_votacao": "c0d8c794198a49da826cbfab4e556ae9",
+  "run_votacao": "c3dcf580529c45698be4b0b7fca1153d",
   "candidatos": {
     "logistica": {
       "modelo": "A",
       "algoritmo": "logistica",
-      "run_id": "f4f9ea1227974b368b82ad5009675421",
+      "run_id": "6e448b581bcf4c60b2db0e1241a19ff3",
       "metricas": {
-        "roc_auc": 0.7891,
-        "pr_auc": 0.1255,
-        "brier": 0.0199,
-        "razao_prevista_observada": 0.917,
-        "captura_top_10pct": 0.4582,
-        "captura_top_5pct": 0.3341
+        "roc_auc": 0.7885,
+        "pr_auc": 0.127,
+        "brier": 0.0202,
+        "razao_prevista_observada": 0.921,
+        "captura_top_10pct": 0.4639,
+        "captura_top_5pct": 0.3354
       }
     },
     "hist_gradient_boosting": {
       "modelo": "B",
       "algoritmo": "hist_gradient_boosting",
-      "run_id": "1dcf9b7a028e48e7aff8b398d813352b",
+      "run_id": "289a177766e84b7e8ae04d4839605530",
       "metricas": {
-        "roc_auc": 0.8102,
-        "pr_auc": 0.1332,
-        "brier": 0.01975,
-        "razao_prevista_observada": 0.917,
-        "captura_top_10pct": 0.4939,
-        "captura_top_5pct": 0.3547
+        "roc_auc": 0.81,
+        "pr_auc": 0.1346,
+        "brier": 0.02004,
+        "razao_prevista_observada": 0.91,
+        "captura_top_10pct": 0.4884,
+        "captura_top_5pct": 0.3529
       }
     }
   },
   "decisao": "mantido",
-  "run_decisao": "2d032102f4884e1ca2d80463a15fb65a"
+  "run_decisao": "f515689851984519b6cbe2bca849895b"
 }
