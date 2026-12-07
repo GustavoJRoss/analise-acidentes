@@ -1,7 +1,7 @@
 {
-  "cycle_id": "20261206-1751-47681522239",
+  "cycle_id": "20261207-2249-47937978612",
   "data_version": "v2024-12-73b1f3da",
-  "iniciado_em": "2026-12-06T17:51:30+00:00",
+  "iniciado_em": "2026-12-07T22:49:46+00:00",
   "lotes": [
     "2024-01",
     "2024-02",
@@ -16,17 +16,15 @@
     "2024-11",
     "2024-12"
   ],
-  "lotes_novos": [
-    "2024-12"
-  ],
+  "lotes_novos": [],
   "fim_dos_dados": "2024-12-31",
   "linhas_brutas": 159461,
-  "linhas_brutas_novas": 1797,
+  "linhas_brutas_novas": 0,
   "duplicatas_removidas": 161307,
   "primeiro_ciclo": false,
   "gatilho": "schedule",
   "inicio_validacao": "2024-07-01",
-  "run_etl": "7595442d803a4c39833e451685beabe4",
+  "run_etl": "b51b634c0fa24988a3a30d5047efac01",
   "alerta_drift": false,
   "features_eleitas": [
     "taxa_historica_periodo",
@@ -41,12 +39,12 @@
     "temperatura",
     "nebulosidade"
   ],
-  "run_votacao": "c3dcf580529c45698be4b0b7fca1153d",
+  "run_votacao": "10cc830de4024329854a56630c7674e1",
   "candidatos": {
     "logistica": {
       "modelo": "A",
       "algoritmo": "logistica",
-      "run_id": "6e448b581bcf4c60b2db0e1241a19ff3",
+      "run_id": "32b4c7998416479b92d6b682c5e39277",
       "metricas": {
         "roc_auc": 0.7885,
         "pr_auc": 0.127,
@@ -59,7 +57,7 @@
     "hist_gradient_boosting": {
       "modelo": "B",
       "algoritmo": "hist_gradient_boosting",
-      "run_id": "289a177766e84b7e8ae04d4839605530",
+      "run_id": "c07cad3ace5f49328da42d88ce8d2bf6",
       "metricas": {
         "roc_auc": 0.81,
         "pr_auc": 0.1346,
@@ -71,5 +69,5 @@
     }
   },
   "decisao": "mantido",
-  "run_decisao": "f515689851984519b6cbe2bca849895b"
+  "run_decisao": "f1df67fcf7ba47178171d5c416d36431"
 }
