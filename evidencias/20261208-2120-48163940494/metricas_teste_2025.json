@@ -1,0 +1,8 @@
+{
+  "roc_auc": 0.8205,
+  "pr_auc": 0.1388,
+  "brier": 0.01925,
+  "razao_prevista_observada": 0.942,
+  "captura_top_10pct": 0.501,
+  "captura_top_5pct": 0.3641
+}

@@ -829,7 +829,63 @@
       "decisao": "mantido",
       "motivo": "pr_auc 0.1346 vs vigente 0.1341: melhoria 0.0005 < limiar 0.002",
       "vigente_apos": "20261130-2230-46527535578"
+    },
+    {
+      "cycle_id": "20261208-2120-48163940494",
+      "data_version": "v2024-12-73b1f3da",
+      "gatilho": "schedule",
+      "lotes_novos": [],
+      "features_eleitas": [
+        "taxa_historica_periodo",
+        "taxa_historica",
+        "acid_ult_365d",
+        "delegacia",
+        "lon",
+        "br",
+        "vmd",
+        "lat",
+        "periodo_idx",
+        "temperatura",
+        "nebulosidade"
+      ],
+      "candidatos": {
+        "logistica": {
+          "modelo": "A",
+          "algoritmo": "logistica",
+          "run_id": "d854394f3e1d4d8a83323e1c4a9f05a5",
+          "metricas": {
+            "roc_auc": 0.7885,
+            "pr_auc": 0.127,
+            "brier": 0.0202,
+            "razao_prevista_observada": 0.921,
+            "captura_top_10pct": 0.4639,
+            "captura_top_5pct": 0.3354
+          }
+        },
+        "hist_gradient_boosting": {
+          "modelo": "B",
+          "algoritmo": "hist_gradient_boosting",
+          "run_id": "00880a4708804dcb86ce791daf43b277",
+          "metricas": {
+            "roc_auc": 0.81,
+            "pr_auc": 0.1346,
+            "brier": 0.02004,
+            "razao_prevista_observada": 0.91,
+            "captura_top_10pct": 0.4884,
+            "captura_top_5pct": 0.3529
+          }
+        }
+      },
+      "vencedor_ciclo": "hist_gradient_boosting",
+      "metrica": "pr_auc",
+      "valor_vencedor": 0.1346,
+      "falhas_qualidade": [],
+      "valor_vigente": 0.1341,
+      "melhoria": 0.0005,
+      "decisao": "mantido",
+      "motivo": "pr_auc 0.1346 vs vigente 0.1341: melhoria 0.0005 < limiar 0.002",
+      "vigente_apos": "20261130-2230-46527535578"
     }
   ],
-  "ultimo_ciclo": "20261207-2249-47937978612"
+  "ultimo_ciclo": "20261208-2120-48163940494"
 }
