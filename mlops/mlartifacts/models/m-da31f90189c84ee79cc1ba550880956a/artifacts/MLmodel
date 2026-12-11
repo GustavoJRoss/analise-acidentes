@@ -1,0 +1,23 @@
+artifact_path: file:///home/runner/work/analise-acidentes/analise-acidentes/mlops/mlartifacts/models/m-da31f90189c84ee79cc1ba550880956a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-da31f90189c84ee79cc1ba550880956a
+model_size_bytes: 3636
+model_uuid: m-da31f90189c84ee79cc1ba550880956a
+prompts: null
+run_id: e658fa6154f445469dbe7977f2718a3c
+utc_time_created: '2026-12-11 02:35:57.758819'
