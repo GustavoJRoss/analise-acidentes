@@ -1,7 +1,7 @@
 {
-  "cycle_id": "20261218-1544-50329777411",
+  "cycle_id": "20261219-1458-50501846622",
   "data_version": "v2024-12-73b1f3da",
-  "iniciado_em": "2026-12-18T15:45:01+00:00",
+  "iniciado_em": "2026-12-19T14:58:48+00:00",
   "lotes": [
     "2024-01",
     "2024-02",
@@ -24,7 +24,7 @@
   "primeiro_ciclo": false,
   "gatilho": "schedule",
   "inicio_validacao": "2024-07-01",
-  "run_etl": "ee611f6d4bfd4798bf5df0857fad7f78",
+  "run_etl": "775b0e4e4f6a4ccd9fa06b08a6f1f66e",
   "alerta_drift": false,
   "features_eleitas": [
     "taxa_historica_periodo",
@@ -39,12 +39,12 @@
     "temperatura",
     "nebulosidade"
   ],
-  "run_votacao": "5b5be10e019148519c0ae78eb0c2a045",
+  "run_votacao": "53b3201d2c9e4c16814ba81715cf8d94",
   "candidatos": {
     "logistica": {
       "modelo": "A",
       "algoritmo": "logistica",
-      "run_id": "e7e5465f6a6c40cba07b0ab172cb04af",
+      "run_id": "6357304629b7454e8d6ee92390b5e28f",
       "metricas": {
         "roc_auc": 0.7885,
         "pr_auc": 0.127,
@@ -57,7 +57,7 @@
     "hist_gradient_boosting": {
       "modelo": "B",
       "algoritmo": "hist_gradient_boosting",
-      "run_id": "4a1d201f313649958d8a346441255e7f",
+      "run_id": "713c6e46bbd441fa923725b855f0479c",
       "metricas": {
         "roc_auc": 0.81,
         "pr_auc": 0.1346,
@@ -69,5 +69,5 @@
     }
   },
   "decisao": "mantido",
-  "run_decisao": "6f7528c72dbe49bf853f1373b52d3449"
+  "run_decisao": "25785cf07dca420a852400a04e1e88bb"
 }
